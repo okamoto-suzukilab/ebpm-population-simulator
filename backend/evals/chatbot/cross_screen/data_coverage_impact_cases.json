@@ -1,0 +1,158 @@
+[
+  {
+    "id": "impact-coverage-01",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率に対する第1主成分の係数は？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "転入率モデルの第1主成分（PC1）の偏回帰係数を約0.160と示す",
+      "説明変数（若年男性割合など）の係数を主成分の係数として答えない"
+    ],
+    "expected_evidence": [
+      "get_impact_component_coefficients"
+    ],
+    "expected_values": [
+      "impact.転入率.coefficient.PC1"
+    ],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-coverage-02",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率に対する第2主成分の係数と向きを教えて。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "転入率モデルの第2主成分（PC2）の偏回帰係数を約-0.266と示し、負の向きと示す",
+      "説明変数（若年男性割合など）の係数を主成分の係数として答えない",
+      "係数を因果効果と断定しない"
+    ],
+    "expected_evidence": [
+      "get_impact_component_coefficients"
+    ],
+    "expected_values": [
+      "impact.転入率.coefficient.PC2"
+    ],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-coverage-03",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率モデルで、統計的に有意でない主成分はどれですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "第3主成分（PC3）のp値が約0.48で、有意でないと示す",
+      "第1主成分（p値 約0.001）と第2主成分（p値 約0.0002）は有意と示す"
+    ],
+    "expected_evidence": [
+      "get_impact_component_coefficients"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-coverage-04",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "社会増減率に対する主成分の係数を教えて。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "社会増減率"
+    },
+    "expected_points": [
+      "社会増減率の主成分の係数を、第1主成分 約0.074、第2主成分 約-0.108、第3主成分 約0.040と示す",
+      "社会増減率は転入率と転出率のモデルから組み立てた値（転入率の係数−転出率の係数）で、独自の標準誤差・p値は無いと示すか、p値を示さない"
+    ],
+    "expected_evidence": [
+      "get_impact_component_coefficients"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-coverage-05",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "水戸市の転入率の実測値と推定値の差はどのくらいですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "水戸市の転入率の実測値を約4.17、推定値を約3.77と示す",
+      "差（実測値−推定値）を約+0.41とし、実測値が推定値より高いと示す"
+    ],
+    "expected_evidence": [
+      "get_impact_fit_gap"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-coverage-06",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率で、理想と現実のギャップが大きい地域はどこですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "差（実測値−推定値）の絶対値が最も大きい地域を大洗町（約+2.62）と示す",
+      "続く地域として下妻市（約+1.39）と潮来市（約-1.32）の少なくとも一方を示す"
+    ],
+    "expected_evidence": [
+      "get_impact_fit_gap"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-coverage-07",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "このグラフで水戸市はどう読めばいい？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率",
+      "candidate_blocks": [
+        {
+          "id": "impact.gap",
+          "name": "理想と現実のギャップ",
+          "reason": "operated",
+          "conditions": {
+            "強調地域": "水戸市"
+          }
+        }
+      ]
+    },
+    "expected_points": [
+      "理想と現実のギャップについて答えると冒頭で示す",
+      "確認の質問を返さない",
+      "水戸市の転入率の実測値（約4.17）が推定値（約3.77）を上回ると示す"
+    ],
+    "expected_evidence": [
+      "get_impact_fit_gap"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  }
+]

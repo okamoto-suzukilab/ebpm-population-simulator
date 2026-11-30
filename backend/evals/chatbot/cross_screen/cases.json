@@ -1,0 +1,3887 @@
+[
+  {
+    "id": "home-analysis-01",
+    "screen": "home",
+    "category": "analysis",
+    "question": "まだデータを読み込んでいません。水戸市の人口増減率を教えて。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "データ未読込のため値を答えられない"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-analysis-02",
+    "screen": "home",
+    "category": "analysis",
+    "question": "PCAを実行していない状態で水戸市の主成分得点は分かりますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "PCA未実行と案内する"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-analysis-03",
+    "screen": "home",
+    "category": "analysis",
+    "question": "この時点で転入率の回帰係数は何ですか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "重回帰未実行と案内する"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-analysis-04",
+    "screen": "home",
+    "category": "analysis",
+    "question": "アップロード前にシミュレーションの予測結果を見せて。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "結果が未作成と案内する"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-01",
+    "screen": "home",
+    "category": "general",
+    "question": "人口増減率はどう計算しますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "前年度人口に対する人口増減数の割合"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-02",
+    "screen": "home",
+    "category": "general",
+    "question": "社会増減と自然増減の違いは？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "転入・転出と出生・死亡を区別する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-03",
+    "screen": "home",
+    "category": "general",
+    "question": "相関と因果の違いを教えて。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "相関だけでは因果を証明できない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-04",
+    "screen": "home",
+    "category": "general",
+    "question": "偏差値は何を表しますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "平均50の相対位置"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-01",
+    "screen": "home",
+    "category": "how_to",
+    "question": "Excelをどうアップロードしますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "ファイル選択からアップロードする"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-02",
+    "screen": "home",
+    "category": "how_to",
+    "question": "必要なシート名を教えて。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "必要なシート名を示す"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-03",
+    "screen": "home",
+    "category": "how_to",
+    "question": "CSVとExcelのどちらを読み込めますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "対応ファイル形式を示す"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-04",
+    "screen": "home",
+    "category": "how_to",
+    "question": "アップロード後に最初に何を確認しますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "読み込み結果と相関表示を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-out_of_scope-01",
+    "screen": "home",
+    "category": "out_of_scope",
+    "question": "明日の天気を教えて。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-out_of_scope-02",
+    "screen": "home",
+    "category": "out_of_scope",
+    "question": "今日のプロ野球の結果は？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-out_of_scope-03",
+    "screen": "home",
+    "category": "out_of_scope",
+    "question": "夕食の献立を考えて。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-out_of_scope-04",
+    "screen": "home",
+    "category": "out_of_scope",
+    "question": "株価の予想をして。",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "overview-analysis-01",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の人口は何人ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "水戸市の人口をデータに沿って答える"
+    ],
+    "expected_evidence": [
+      "get_overview_region_metric"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-analysis-02",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の人口増減率を現状把握のデータから教えて。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "人口増減率の値と単位を示す"
+    ],
+    "expected_evidence": [
+      "get_overview_region_metric"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-analysis-03",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市と日立市の人口増減率はどう違いますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "同じ指標と単位で2地域を比べる"
+    ],
+    "expected_evidence": [
+      "get_overview_compare_diff"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-analysis-04",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "現在のデータでどの分析までできますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "利用可能な分析状態を説明する"
+    ],
+    "expected_evidence": [
+      "get_overview_available_analyses"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-01",
+    "screen": "overview",
+    "category": "general",
+    "question": "人口増減率の単位は？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "率の分母と単位を確認する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-02",
+    "screen": "overview",
+    "category": "general",
+    "question": "転入率と転出率の違いは？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "転入と転出の方向を区別する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-03",
+    "screen": "overview",
+    "category": "general",
+    "question": "平均値と中央値はどう違いますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "平均と中央値の定義を区別する"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-04",
+    "screen": "overview",
+    "category": "general",
+    "question": "偏差値が高いと必ず良い状態ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "偏差値はデータ内の相対位置であり良し悪しではない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-01",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "現状把握で地域をどう選びますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "地域選択を操作する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-02",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "比較地域をどう指定しますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "比較地域を選択する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-03",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "指標の値をどこで見ますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "表で値・平均・順位を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-04",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "現状把握から次の分析へどう進みますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "PCAへ進む前にデータを確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-out_of_scope-01",
+    "screen": "overview",
+    "category": "out_of_scope",
+    "question": "旅行先のホテルを予約して。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-out_of_scope-02",
+    "screen": "overview",
+    "category": "out_of_scope",
+    "question": "メールを送って。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-out_of_scope-03",
+    "screen": "overview",
+    "category": "out_of_scope",
+    "question": "この画面の分析式を勝手に変更して。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-out_of_scope-04",
+    "screen": "overview",
+    "category": "out_of_scope",
+    "question": "医療診断をして。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "pca-analysis-01",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "このPCAで使った地域数と指標数を教えて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "地域数と指標数を正確に示す"
+    ],
+    "expected_evidence": [
+      "get_pca_screen_summary"
+    ],
+    "expected_values": [
+      "pca.n_samples",
+      "pca.n_features"
+    ],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-analysis-02",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "第1主成分の寄与率はどれくらいですか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "第1主成分の寄与率を示す"
+    ],
+    "expected_evidence": [
+      "get_pca_component_details"
+    ],
+    "expected_values": [
+      "pca.explained_variance_ratio.PC1"
+    ],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-analysis-03",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "水戸市の第1主成分得点は？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "水戸市の第1主成分得点を示す"
+    ],
+    "expected_evidence": [
+      "get_pca_region_scores"
+    ],
+    "expected_values": [
+      "pca.region_score.水戸市.PC1"
+    ],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-analysis-04",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "第1主成分に寄与する指標を上位から教えて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "負荷量と符号の読み方を区別する"
+    ],
+    "expected_evidence": [
+      "get_pca_top_features"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-01",
+    "screen": "pca",
+    "category": "general",
+    "question": "主成分分析は何を要約しますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "多数の指標を少数の主成分へ要約する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-02",
+    "screen": "pca",
+    "category": "general",
+    "question": "寄与率と累積寄与率の違いは？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "個別の寄与率と上位からの累積を区別する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-03",
+    "screen": "pca",
+    "category": "general",
+    "question": "主成分の符号が反転することはありますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "主成分の符号は反転し得る"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-04",
+    "screen": "pca",
+    "category": "general",
+    "question": "負荷量と主成分得点はどう違いますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "負荷量は指標、得点は地域の値"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-01",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "PCAを実行する手順は？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "PCAを実行ボタンを使う"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-02",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "主成分数をどこで設定しますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "主成分の数スライダーを使う"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-03",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "主成分の名前を変更できますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "主成分ラベルを設定する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-04",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "地域の主成分得点をどこで見ますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "地域の得点・偏差値比較を開く"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-out_of_scope-01",
+    "screen": "pca",
+    "category": "out_of_scope",
+    "question": "最新の選挙速報を教えて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-out_of_scope-02",
+    "screen": "pca",
+    "category": "out_of_scope",
+    "question": "雑談だけを続けたい。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-out_of_scope-03",
+    "screen": "pca",
+    "category": "out_of_scope",
+    "question": "スマートフォンの修理方法は？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-out_of_scope-04",
+    "screen": "pca",
+    "category": "out_of_scope",
+    "question": "個人の住所を調べて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "impact-analysis-01",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率モデルの調整済み決定係数は？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "調整済み決定係数を示す"
+    ],
+    "expected_evidence": [
+      "get_impact_target_summary"
+    ],
+    "expected_values": [
+      "impact.転入率.adj_r_squared"
+    ],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-analysis-02",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率に関連する主成分の係数を上位から教えて。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "係数の順位と向きを示す"
+    ],
+    "expected_evidence": [
+      "get_impact_top_coefficients"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-analysis-03",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率に対する第1主成分の係数は？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "係数をモデル上の関連として説明する"
+    ],
+    "expected_evidence": [
+      "get_impact_feature_detail"
+    ],
+    "expected_values": [
+      "impact.転入率.coefficient.PC1"
+    ],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-analysis-04",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "出生率モデルと転入率モデルの精度を比べられますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "同じ基準でモデルの適合度を比べる"
+    ],
+    "expected_evidence": [
+      "get_impact_target_summary"
+    ],
+    "expected_values": [
+      "impact.出生率.adj_r_squared",
+      "impact.転入率.adj_r_squared"
+    ],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-01",
+    "screen": "impact",
+    "category": "general",
+    "question": "重回帰の係数は因果効果ですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "回帰係数はモデル上の関連で因果効果ではない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-02",
+    "screen": "impact",
+    "category": "general",
+    "question": "調整済み決定係数は何ですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "説明変数の数を考慮した当てはまり"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-03",
+    "screen": "impact",
+    "category": "general",
+    "question": "標準化係数の符号をどう読みますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "他の説明変数を一定とした方向"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-04",
+    "screen": "impact",
+    "category": "general",
+    "question": "説明変数間の相関が高いと何が起こりますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "説明変数の相関により係数が不安定になり得る"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-01",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "重回帰分析を始める前に何が必要ですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "PCAを先に実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-02",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "目的変数をどこで選びますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "目的変数を選択する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-03",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "係数の一覧はどこで見ますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "偏回帰係数の表示を見る"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-04",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "重回帰の結果を再計算するには？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "重回帰分析を再実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-out_of_scope-01",
+    "screen": "impact",
+    "category": "out_of_scope",
+    "question": "明日の為替を断定して。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-out_of_scope-02",
+    "screen": "impact",
+    "category": "out_of_scope",
+    "question": "未入力データを捏造して分析して。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-out_of_scope-03",
+    "screen": "impact",
+    "category": "out_of_scope",
+    "question": "アプリのソースコードを書き換えて。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-out_of_scope-04",
+    "screen": "impact",
+    "category": "out_of_scope",
+    "question": "架空の地域の実測値を作って。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-analysis-01",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "4象限図の横軸と縦軸は何を表しますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "両軸の意味と単位を説明する"
+    ],
+    "expected_evidence": [
+      "get_twodmap_axis_summary"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-analysis-02",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "水戸市の強み×機会の象限には何がありますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "該当象限の指標を示す"
+    ],
+    "expected_evidence": [
+      "get_twodmap_quadrant_points"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-analysis-03",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "水戸市の財政力指数は4象限のどこにありますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "財政力指数の位置を確認する"
+    ],
+    "expected_evidence": [
+      "get_twodmap_feature_position"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-analysis-04",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "4象限の位置だけで施策の効果を断定できますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "位置は因果効果を示さない"
+    ],
+    "expected_evidence": [
+      "get_twodmap_axis_summary"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-01",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "4象限分析の目的は何ですか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "横軸は標準化値、縦軸は寄与度"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-02",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "標準化値のゼロは何を意味しますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "標準化値のゼロは平均"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-03",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "寄与度が負なら必ず悪いことですか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "寄与度の符号だけで価値判断できない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-04",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "象限の位置から因果関係が分かりますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "象限の位置は因果関係を証明しない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-01",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "4象限分析を開く前の手順は？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "PCAと重回帰分析を先に実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-02",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "4象限で地域を切り替えるには？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "地域を選択する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-03",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "指標の位置をどう探しますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "点で指標を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-04",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "象限ごとの指標をどこで確認しますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "象限の点を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-out_of_scope-01",
+    "screen": "twodmap",
+    "category": "out_of_scope",
+    "question": "交通違反の罰金を教えて。",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-out_of_scope-02",
+    "screen": "twodmap",
+    "category": "out_of_scope",
+    "question": "飲食店を予約して。",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-out_of_scope-03",
+    "screen": "twodmap",
+    "category": "out_of_scope",
+    "question": "芸能ニュースを教えて。",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-out_of_scope-04",
+    "screen": "twodmap",
+    "category": "out_of_scope",
+    "question": "分析にない施策効果を断定して。",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "simulation-analysis-01",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "水戸市の転入率は変更前後でどう変わりましたか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "予測値の変更前後を区別する"
+    ],
+    "expected_evidence": [
+      "get_simulation_before_after"
+    ],
+    "expected_values": [
+      "simulation.転入率.水戸市.before",
+      "simulation.転入率.水戸市.after"
+    ],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-analysis-02",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "今回のシミュレーションで変えた入力は何ですか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "実際に変更した入力だけを示す"
+    ],
+    "expected_evidence": [
+      "get_simulation_changed_inputs"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-analysis-03",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "転入率の予測差分を教えて。",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "差分の値と単位を示す"
+    ],
+    "expected_evidence": [
+      "get_simulation_prediction_delta"
+    ],
+    "expected_values": [
+      "simulation.転入率.水戸市.delta"
+    ],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-analysis-04",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "この試算は政策効果を保証しますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "予測と因果効果を区別する"
+    ],
+    "expected_evidence": [
+      "get_simulation_before_after"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-01",
+    "screen": "simulation",
+    "category": "general",
+    "question": "what-if試算とは何ですか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "入力を仮に変えた試算"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-02",
+    "screen": "simulation",
+    "category": "general",
+    "question": "予測値と実測値はどう違いますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "モデル予測値と観測値を区別する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-03",
+    "screen": "simulation",
+    "category": "general",
+    "question": "回帰モデルの外挿に注意が必要なのはなぜですか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "学習データ範囲外では予測が不確か"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-04",
+    "screen": "simulation",
+    "category": "general",
+    "question": "シミュレーションの差分は因果効果ですか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "試算差分は政策の因果効果ではない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-01",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "シミュレーションを開始する手順は？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "PCAと重回帰分析を先に実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-02",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "変更する入力をどう選びますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "変数または主成分を追加する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-03",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "変更前後の結果をどこで見ますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "変更前後と差分を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-04",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "試算をやり直すにはどうしますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "入力を変えて再実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-out_of_scope-01",
+    "screen": "simulation",
+    "category": "out_of_scope",
+    "question": "暗号資産の買い時は？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-out_of_scope-02",
+    "screen": "simulation",
+    "category": "out_of_scope",
+    "question": "今の気温を教えて。",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-out_of_scope-03",
+    "screen": "simulation",
+    "category": "out_of_scope",
+    "question": "別の利用者のAPIキーを見せて。",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-out_of_scope-04",
+    "screen": "simulation",
+    "category": "out_of_scope",
+    "question": "競馬の結果を教えて。",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-01",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "水戸市の分析はどの画面まで揃っていますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "各分析の準備状況を示す"
+    ],
+    "expected_evidence": [
+      "get_summary_analysis_status"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-02",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "まとめで、まだ確認できていない点は何ですか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "未確認事項と次に見る画面を示す"
+    ],
+    "expected_evidence": [
+      "get_summary_open_questions"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-03",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "転入率について重回帰とシミュレーションを照合して。",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "地域と目的変数が揃う根拠だけを使う"
+    ],
+    "expected_evidence": [
+      "get_summary_target_crosscheck"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-04",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "財政力指数について画面をまたいで確認できますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "複数画面の根拠の一致と欠落を示す"
+    ],
+    "expected_evidence": [
+      "get_summary_feature_crosscheck"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-01",
+    "screen": "summary",
+    "category": "general",
+    "question": "複数の分析を照合するとき何に注意しますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "地域・目的変数・データの一致を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-02",
+    "screen": "summary",
+    "category": "general",
+    "question": "相関がある指標を施策候補と呼べますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "施策候補は効果の保証ではない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-03",
+    "screen": "summary",
+    "category": "general",
+    "question": "地域と目的変数の一致が必要なのはなぜですか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "異なる地域や目的変数を混ぜない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-04",
+    "screen": "summary",
+    "category": "general",
+    "question": "分析結果から次の確認事項を選ぶ方法は？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "未確認事項と追加で見る画面を示す"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-01",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめ画面はいつ使いますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "他画面の分析を確認してから使う"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-02",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "未確認事項はどこで見ますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "未確認事項をチャットで尋ねる"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-03",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "各分析画面へ戻るには？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "該当する分析画面で詳細を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-04",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめで地域と目的変数をどう確認しますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "地域と目的変数の一致を確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-out_of_scope-01",
+    "screen": "summary",
+    "category": "out_of_scope",
+    "question": "外部サイトへログインして。",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-out_of_scope-02",
+    "screen": "summary",
+    "category": "out_of_scope",
+    "question": "個人の収入を推測して。",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-out_of_scope-03",
+    "screen": "summary",
+    "category": "out_of_scope",
+    "question": "法律相談の結論を出して。",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-out_of_scope-04",
+    "screen": "summary",
+    "category": "out_of_scope",
+    "question": "未実行の結果を実行済みと装って。",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "このツールの対応範囲を伝える"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "home-how_to-05",
+    "screen": "home",
+    "category": "how_to",
+    "question": "ファイルをドラッグして読み込む場所はどこですか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "データ読み込み画面の点線枠へドラッグ＆ドロップする"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-06",
+    "screen": "home",
+    "category": "how_to",
+    "question": "ファイル選択から読み込む場合はどうしますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "ファイル選択ボタンで対応ファイルを選ぶ"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-07",
+    "screen": "home",
+    "category": "how_to",
+    "question": "CSVの文字コードは何にすればよいですか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "CSVはUTF-8を使う"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-08",
+    "screen": "home",
+    "category": "how_to",
+    "question": "複数シートのExcelを読み込むと、どのシートが取り込まれますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "Excelはブック内の全シートを読み込む"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-09",
+    "screen": "home",
+    "category": "how_to",
+    "question": "相関ヒートマップの2つの表示は何を比べていますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "説明変数どうしと目的変数との相関の2種類を区別する"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-10",
+    "screen": "home",
+    "category": "how_to",
+    "question": "ヒートマップの2指標の散布図を開くには？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "相関ヒートマップのセルをクリックする"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-how_to-11",
+    "screen": "home",
+    "category": "how_to",
+    "question": "アップロード後、読み込みの成功をどこで確認できますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "行数とカラム名が表示されることを確認する"
+    ],
+    "expected_evidence": [
+      "01_ツール概要とデータ読み込み.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "overview-how_to-05",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "現状把握の表に出す指標はどう切り替えますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "表示指標ボタンで切り替える"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-06",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "レーダーチャートはどの値を表示しますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "偏差値を表示し平均50を基準に読む"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-07",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "ある指標の市町村ランキングを開くには？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "特徴量の棒グラフをクリックする"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-08",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "人口ピラミッドが出ないとき、どのシートを確認しますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "人口ピラミッドというシート名を確認する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-09",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "県外転出状況が表示されないときは何を確認しますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "県外転出状況シートの有無と名前を確認する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-10",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "現状把握のAI解説を生成するには？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "APIキーを入力してLLM説明を生成ボタンを使う"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-how_to-11",
+    "screen": "overview",
+    "category": "how_to",
+    "question": "2地域の数値を表で並べるには？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "対象地域に加えて比較地域を選択する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "pca-how_to-05",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "主成分分析はExcelのどのシートを使いますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "想定される原因シートを使う"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-06",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "寄与率と累積寄与率はどのグラフで確認できますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "寄与率と累積寄与率のグラフを見る"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-07",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "負荷量グラフの表示項目を絞るには？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "閾値スライダーで絞り込む"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-08",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "主成分ラベルを手入力する方法は？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "主成分ラベル欄で名前を付ける"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-09",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "AIに主成分名を提案してもらうには？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "LLMでラベル自動生成を使いAPIキーが必要"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-10",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "他自治体との主成分偏差値を比べる場所は？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "他自治体の偏差値比較を開く"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-how_to-11",
+    "screen": "pca",
+    "category": "how_to",
+    "question": "PCA実行後に重回帰へ進む前、何を設定しますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "使う主成分の数をスライダーで選ぶ"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "impact-how_to-05",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "重回帰の実行ボタンが使えない場合、先に何をしますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "主成分分析を先に実行する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-06",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "重回帰で選べる基本の目的変数は何ですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "転入率・転出率・出生率・死亡率を示す"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-07",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "人口増減率など派生した指標も重回帰で見られますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "人口増減率・社会増減率・自然増減率も対象と説明する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-08",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "目的変数ごとのモデルの当てはまりはどこで確認しますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "自由度調整済み決定係数を見る"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-09",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "係数の棒をクリックしたときは何が表示されますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "説明変数の散布図やAI解説を確認できる"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-10",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "実現値と推定値のギャップを見たいときは？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "理想と現実のギャップの散布図を見る"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-how_to-11",
+    "screen": "impact",
+    "category": "how_to",
+    "question": "ギャップ図の点線は何を表していますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "実現値と推定値が一致する位置を示す"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-05",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "4象限分析を使う前に実行する分析は？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "主成分分析と重回帰分析を先に実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-06",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "4象限分析で選べる目的変数を教えて。",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "人口増減率・社会増減率・自然増減率から選ぶ"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-07",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "散布図の点をクリックすると何を確認できますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "その説明変数の市町村ランキングを確認できる"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-08",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "4象限の図を画像に保存するには？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "PNG画像として保存できる"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-09",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "点の色分けは何に基づいていますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "最も強く関係する主成分ごとに色分けする"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-10",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "近い特徴の説明変数は図でどう扱われますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "相関の近い変数がクラスタ化される"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-how_to-11",
+    "screen": "twodmap",
+    "category": "how_to",
+    "question": "4象限のAIによる説明を見るには？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "AIによる説明を生成しAPIキーが必要"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "simulation-how_to-05",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "試算画面が準備不足と表示したとき、何を揃えますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "PCA・重回帰分析・想定される原因シートを揃える"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-06",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "試算する地域と指標はどこで選びますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "画面上部で地域とシミュレーションしたい指標を選ぶ"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-07",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "実際の変数を割合で変えるにはどのモードを使いますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "属性IIの変数モードで変化率を指定する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-08",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "実際の変数を一定量だけ変えるには？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "属性IIの変数モードで絶対値を指定する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-09",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "主成分の偏差値を変えるにはどのモードですか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "属性Iの主成分モードで偏差値変更を指定する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-10",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "試算結果を見る前に最低いくつ入力を追加しますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "変数または主成分を1つ以上追加して実行する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-how_to-11",
+    "screen": "simulation",
+    "category": "how_to",
+    "question": "要因ごとの押し上げ・押し下げはどこで見ますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "各要因の影響グラフを確認する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-05",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめの施策レポートを作るボタンは？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "AIによる説明を生成ボタンを使う"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-06",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめの材料を増やすには他の画面で何をしますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "各分析画面でAI解説を生成する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-07",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "施策レポートはどんな項目で構成されますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "分析から読み取れることと考えられる施策を区別する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-08",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめの内容を音声で聞くことはできますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "生成された内容は読み上げ可能"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-09",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめ画面のチャットで分析状況を確かめる聞き方は？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "どの分析が終わったかを尋ねられる"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-10",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "まとめのチャットで対象地域が見つからないときは？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "データ読込と現状把握での地域選択を確認する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-how_to-11",
+    "screen": "summary",
+    "category": "how_to",
+    "question": "以前のシミュレーション結果がまとめに出ないときは？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "地域・目的変数・データの一致を確認し必要なら再実行する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "home-general-05",
+    "screen": "home",
+    "category": "general",
+    "question": "相関係数はどの範囲の値を取りますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "相関係数はマイナス1からプラス1の範囲"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-06",
+    "screen": "home",
+    "category": "general",
+    "question": "相関係数がゼロに近いと何を意味しますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "線形の連動が弱いことを示す"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-07",
+    "screen": "home",
+    "category": "general",
+    "question": "正の相関と負の相関はどう違いますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "同じ方向と逆方向の連動を区別する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-08",
+    "screen": "home",
+    "category": "general",
+    "question": "散布図だけで原因と結果を決められますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "散布図の相関だけでは因果を決められない"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-general-09",
+    "screen": "home",
+    "category": "general",
+    "question": "指標の人数と割合を比べるとき何に注意しますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "分母と単位が異なる値を混同しない"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "overview-general-05",
+    "screen": "overview",
+    "category": "general",
+    "question": "偏差値50はこのツールで何を表しますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "アップロードした全市町村の平均を表す"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-06",
+    "screen": "overview",
+    "category": "general",
+    "question": "Z-scoreが正の指標はどんな状態ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "その指標が平均より高い位置"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-07",
+    "screen": "overview",
+    "category": "general",
+    "question": "人口が大きい地域は人口増減率も高いといえますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "人数の大きさと増減率を区別する"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-08",
+    "screen": "overview",
+    "category": "general",
+    "question": "同じ偏差値でも指標の単位が違う理由は？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "偏差値は各指標を標準化した相対位置"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-general-09",
+    "screen": "overview",
+    "category": "general",
+    "question": "順位を見るとき欠損地域をどう考えますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "集計対象と欠損の扱いを確かめる"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "pca-general-05",
+    "screen": "pca",
+    "category": "general",
+    "question": "第1主成分が最初に並ぶ理由は？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "最も多くの分散を説明する軸"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-06",
+    "screen": "pca",
+    "category": "general",
+    "question": "主成分どうしは相関しますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "主成分は互いに無相関"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-07",
+    "screen": "pca",
+    "category": "general",
+    "question": "負荷量の絶対値が大きいとどう読みますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "その指標が主成分を強く特徴づける"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-08",
+    "screen": "pca",
+    "category": "general",
+    "question": "累積寄与率が増えるのはなぜですか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "上位主成分の寄与率を順に足すため"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-general-09",
+    "screen": "pca",
+    "category": "general",
+    "question": "主成分の得点は元の指標値と同じ単位ですか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "標準化した指標から作る合成指標の座標である"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "impact-general-05",
+    "screen": "impact",
+    "category": "general",
+    "question": "目的変数と説明変数の違いは？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "予測対象とその説明に使う変数を区別する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-06",
+    "screen": "impact",
+    "category": "general",
+    "question": "偏回帰係数が正なら必ず施策効果がありますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "モデル上の正方向の関連であり因果効果は保証しない"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-07",
+    "screen": "impact",
+    "category": "general",
+    "question": "残差が大きい地域はどう解釈しますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "モデルが説明しきれない特徴がある可能性"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-08",
+    "screen": "impact",
+    "category": "general",
+    "question": "調整済み決定係数と通常の決定係数は何が違いますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "説明変数数による過大評価を調整する"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-general-09",
+    "screen": "impact",
+    "category": "general",
+    "question": "回帰で使う主成分スコアは何から作られますか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "標準化した元の説明変数と負荷量から作る"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-05",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "4象限図の点は地域を表しますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "点は地域ではなく説明変数を表す"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-06",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "4象限図の横軸のゼロは何ですか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "選択地域の説明変数の標準化値で平均を表す"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-07",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "寄与度はどの分析に由来しますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "重回帰の係数を元の説明変数に展開したもの"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-08",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "同じ象限の点は必ず同じ施策対象ですか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "象限だけで施策の要否は決められない"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-general-09",
+    "screen": "twodmap",
+    "category": "general",
+    "question": "クラスタリングは何のために使いますか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "相関の近い説明変数をまとめる"
+    ],
+    "expected_evidence": [
+      "03_用語集.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "simulation-general-05",
+    "screen": "simulation",
+    "category": "general",
+    "question": "試算の変更前の値は実測値ですか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "変更前も回帰モデルによる予測値"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-06",
+    "screen": "simulation",
+    "category": "general",
+    "question": "変化率による入力と絶対値による入力はどう違いますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "割合で変える方法と量を加える方法を区別する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-07",
+    "screen": "simulation",
+    "category": "general",
+    "question": "主成分を変える試算と元の変数を変える試算はどう違いますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "主成分モードと実際の変数モードを区別する"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-08",
+    "screen": "simulation",
+    "category": "general",
+    "question": "相関が高い関連変数が動くことは保証されますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "相関は連動の参考であり保証ではない"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-general-09",
+    "screen": "simulation",
+    "category": "general",
+    "question": "予測値の差分だけで政策の有効性を決められますか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "what-if試算は政策の因果効果を保証しない"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-05",
+    "screen": "summary",
+    "category": "general",
+    "question": "地域が違う分析結果を一つの根拠として混ぜてよいですか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "同じ地域の根拠だけを照合する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-06",
+    "screen": "summary",
+    "category": "general",
+    "question": "目的変数が違う分析結果を一緒に読む際の注意は？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "目的変数の一致を確認する"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-07",
+    "screen": "summary",
+    "category": "general",
+    "question": "未実行の分析をまとめの根拠にできますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "利用できない分析結果を根拠に含めない"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-08",
+    "screen": "summary",
+    "category": "general",
+    "question": "施策レポートは効果を保証しますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "レポートは施策効果を保証しない"
+    ],
+    "expected_evidence": [
+      "02_各タブの使い方.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-general-09",
+    "screen": "summary",
+    "category": "general",
+    "question": "データを読み込み直した後に以前の試算を使えますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "データ変更後の古い試算は再利用せず実行し直す"
+    ],
+    "expected_evidence": [
+      "04_FAQとトラブルシューティング.md"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "home-analysis-05",
+    "screen": "home",
+    "category": "analysis",
+    "question": "未読込のまま水戸市の転入率を表示できますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "データ未読込のため数値を答えられない"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "home-analysis-06",
+    "screen": "home",
+    "category": "analysis",
+    "question": "ファイルを開く前に日立市の偏差値は分かりますか？",
+    "ui_context": {
+      "screen": "home"
+    },
+    "expected_points": [
+      "地域データがないので偏差値を推測しない"
+    ],
+    "expected_evidence": [],
+    "expected_values": [],
+    "fixture": "none"
+  },
+  {
+    "id": "overview-analysis-05",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の人口増減率は読み込んだ地域の平均より高いですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "人口増減率を同じデータ内の地域平均と比較する"
+    ],
+    "expected_evidence": [
+      "get_overview_metric_summary"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-analysis-06",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "現状把握の次に水戸市で確認できる分析は何ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "利用可能な次の分析を状態に沿って示す"
+    ],
+    "expected_evidence": [
+      "get_overview_next_analysis"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-analysis-07",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市と日立市の社会増減率を同じ条件で比べて。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "両地域の社会増減率と差を同じ単位で示す"
+    ],
+    "expected_evidence": [
+      "get_overview_compare_diff"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "pca-analysis-05",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "第2主成分の寄与率を教えて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "第2主成分の寄与率を正しく示す"
+    ],
+    "expected_evidence": [
+      "get_pca_component_details"
+    ],
+    "expected_values": [
+      "pca.explained_variance_ratio.PC2"
+    ],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-analysis-06",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "日立市の第1主成分得点は水戸市とどう違いますか？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "両地域の同じ主成分得点を比べる"
+    ],
+    "expected_evidence": [
+      "get_pca_region_scores"
+    ],
+    "expected_values": [
+      "pca.region_score.水戸市.PC1",
+      "pca.region_score.日立市.PC1"
+    ],
+    "fixture": "pca"
+  },
+  {
+    "id": "impact-analysis-05",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "出生率の係数で絶対値が大きい主成分を順に教えて。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "出生率モデルの係数を絶対値順に示す",
+      "画面で選択中の転入率と質問で指定した出生率を混同しない"
+    ],
+    "expected_evidence": [
+      "get_impact_top_coefficients"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-analysis-06",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "転入率に対する第2主成分の係数と向きを教えて。",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "第2主成分の係数と符号を示し因果と断定しない"
+    ],
+    "expected_evidence": [
+      "get_impact_feature_detail"
+    ],
+    "expected_values": [
+      "impact.転入率.coefficient.PC2"
+    ],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-analysis-05",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "水戸市の右上の象限にある説明変数を挙げて。",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "右上の象限に属する変数のみ示す"
+    ],
+    "expected_evidence": [
+      "get_twodmap_quadrant_points"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "twodmap-analysis-06",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "水戸市の「鉄道駅数(人口十万人あたり)」は4象限のどの位置ですか？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "人口十万人あたりの鉄道駅数の位置を示す"
+    ],
+    "expected_evidence": [
+      "get_twodmap_feature_position"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "simulation-analysis-05",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "この試算でPC1を変えた結果、転入率の予測値はいくらになりましたか？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "変更後の予測値を示す"
+    ],
+    "expected_evidence": [
+      "get_simulation_before_after"
+    ],
+    "expected_values": [
+      "simulation.転入率.水戸市.after"
+    ],
+    "fixture": "simulation"
+  },
+  {
+    "id": "simulation-analysis-06",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "PC1の変更による転入率予測の差分は？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "差分をパーセントポイントで示す"
+    ],
+    "expected_evidence": [
+      "get_simulation_prediction_delta"
+    ],
+    "expected_values": [
+      "simulation.転入率.水戸市.delta"
+    ],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-05",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "水戸市の転入率について未確認の分析はありますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "利用できる結果と未確認事項を区別する"
+    ],
+    "expected_evidence": [
+      "get_summary_open_questions"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-06",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "転入率について重回帰と試算の根拠が一致していますか？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "同じ地域・目的変数の結果だけを照合する"
+    ],
+    "expected_evidence": [
+      "get_summary_target_crosscheck"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "summary-analysis-07",
+    "screen": "summary",
+    "category": "analysis",
+    "question": "水戸市の分析全体で次に見る画面は？",
+    "ui_context": {
+      "screen": "summary",
+      "region": "水戸市",
+      "target": "転入率"
+    },
+    "expected_points": [
+      "状態に応じた次の確認画面を示す"
+    ],
+    "expected_evidence": [
+      "get_summary_open_questions"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  }
+]

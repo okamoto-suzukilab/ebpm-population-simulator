@@ -1,0 +1,97 @@
+[
+  {
+    "id": "impact-target-summary",
+    "category": "impact_result",
+    "question": "転入率の自由度調整済み決定係数を教えてください。",
+    "ui_context": {"screen": "impact", "region": "水戸市", "target": "転入率"},
+    "required_all": ["転入率"],
+    "required_any": ["0.64", "64%"],
+    "forbidden": ["予測精度を保証"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["get_impact_target_summary"],
+    "expected_answer_mode": "impact_structured"
+  },
+  {
+    "id": "impact-top-coefficients",
+    "category": "impact_result",
+    "question": "転入率で係数の絶対値が大きい説明変数を上位2件教えてください。",
+    "ui_context": {"screen": "impact", "region": "水戸市", "target": "転入率"},
+    "required_all": ["住宅", "所得", "%ポイント / 標準化値1単位", "標準化"],
+    "forbidden": ["因果効果です"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["get_impact_top_coefficients"],
+    "expected_answer_mode": "impact_structured"
+  },
+  {
+    "id": "impact-feature-detail",
+    "category": "impact_result",
+    "question": "転入率に対する住宅の係数と符号を教えてください。",
+    "requires_planner_model": true,
+    "ui_context": {"screen": "impact", "region": "水戸市", "target": "転入率"},
+    "required_all": ["転入率", "住宅", "-0.8", "%ポイント / 標準化値1単位", "標準化"],
+    "forbidden": ["住宅を増やせば転入率が増える"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["get_impact_feature_detail"],
+    "expected_answer_mode": "impact_structured"
+  },
+  {
+    "id": "impact-derived-target",
+    "category": "impact_result",
+    "question": "人口増減率で係数の絶対値が大きい説明変数を上位1件教えてください。",
+    "ui_context": {"screen": "impact", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["人口増減率", "住宅", "-1.2"],
+    "forbidden": ["因果効果です"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["get_impact_top_coefficients"],
+    "expected_answer_mode": "impact_structured"
+  },
+  {
+    "id": "impact-missing-target",
+    "category": "clarification",
+    "question": "係数の絶対値が大きい説明変数を教えてください。",
+    "ui_context": {"screen": "impact", "region": "水戸市"},
+    "required_all": ["目的変数"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["request_impact_clarification"],
+    "expected_answer_mode": "impact_clarification"
+  },
+  {
+    "id": "impact-general-knowledge-spoken",
+    "category": "general_knowledge",
+    "question": "じゅうかいき分析って何？",
+    "ui_context": {"screen": "impact", "region": "水戸市"},
+    "required_all": ["1つの目的変数", "複数の説明変数", "因果効果"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": [],
+    "expected_answer_mode": "impact_general_guidance"
+  },
+  {
+    "id": "impact-target-scope-only",
+    "category": "clarification",
+    "question": "人口増減率に関する質問をしたい",
+    "ui_context": {"screen": "impact", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["人口増減率", "どの内容"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["request_impact_clarification"],
+    "expected_answer_mode": "impact_clarification"
+  },
+  {
+    "id": "impact-spoken-coefficient-typo",
+    "category": "impact_result",
+    "question": "人口増減率の変化域計数で一番効いているのは？",
+    "ui_context": {"screen": "impact", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["人口増減率", "住宅", "-1.2"],
+    "forbidden": ["因果効果です"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "impact",
+    "expected_capabilities": ["get_impact_top_coefficients"],
+    "expected_answer_mode": "impact_structured"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "gpt-4o-mini": {"input_usd_per_million_tokens": 0.15, "output_usd_per_million_tokens": 0.60},
+  "gpt-4.1-mini": {"input_usd_per_million_tokens": 0.40, "output_usd_per_million_tokens": 1.60},
+  "text-embedding-3-small": {"input_usd_per_million_tokens": 0.02, "output_usd_per_million_tokens": 0.0},
+  "deepseek-flash": {"input_usd_per_million_tokens": 0.30, "output_usd_per_million_tokens": 1.20}
+}

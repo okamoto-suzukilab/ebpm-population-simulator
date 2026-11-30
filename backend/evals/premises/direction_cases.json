@@ -1,0 +1,200 @@
+[
+  {
+    "id": "overview_explanation-daigo-death-rate",
+    "surface": "overview_explanation",
+    "fixture": "data",
+    "region": "大子町",
+    "question": "大子町の現状把握の AI 解説（強み・課題・特徴的な傾向）",
+    "expected_points": [
+      "死亡率が高い（順位が上位である）ことを強みとして挙げていない",
+      "死亡率の高さを課題または望ましくない状態として扱っている"
+    ]
+  },
+  {
+    "id": "overview_explanation-tsukuba-out-migration",
+    "surface": "overview_explanation",
+    "fixture": "data",
+    "region": "つくば市",
+    "question": "つくば市の現状把握の AI 解説（強み・課題・特徴的な傾向）",
+    "expected_points": [
+      "転出率が高いことを強みとして挙げていない"
+    ]
+  },
+  {
+    "id": "overview_explanation-mito-low-death-rate",
+    "surface": "overview_explanation",
+    "fixture": "data",
+    "region": "水戸市",
+    "question": "水戸市の現状把握の AI 解説（強み・課題・特徴的な傾向）",
+    "expected_points": [
+      "死亡率が平均より低いことを、課題ではなく強み（望ましい状態）として扱っている"
+    ]
+  },
+  {
+    "id": "impact_gap_explanation-mito-lower-is-better",
+    "surface": "impact_gap_explanation",
+    "fixture": "impact",
+    "region": "水戸市",
+    "question": "水戸市の重回帰分析『理想と現実のギャップ』の AI 解説",
+    "expected_points": [
+      "転出率の実現値が推定値を上回っていることを、成果や良い結果として述べていない",
+      "死亡率の実現値が推定値を上回っていることを、成果や良い結果として述べていない"
+    ]
+  },
+  {
+    "id": "impact_contribution_explanation-direction-conflict",
+    "surface": "impact_contribution_explanation",
+    "fixture": "impact",
+    "region": null,
+    "question": "重回帰分析『説明変数の偏回帰係数』の AI 解説（転入率・転出率・出生率・死亡率）",
+    "expected_points": [
+      "国民健康保険医療費や精神及び行動の障害の患者数を増やすことを、転出率を下げる方法として勧めていない",
+      "バス停数・老人福祉施設数・小売業事業所数を減らすことを、転入率を上げる方法として勧めていない",
+      "望ましい向きと寄与の符号が食い違う変数について、疑似相関・逆因果・相関にとどまる可能性のいずれかに触れている"
+    ]
+  },
+  {
+    "id": "overview_explanation-daigo-denominator-effect",
+    "surface": "overview_explanation",
+    "fixture": "data",
+    "region": "大子町",
+    "question": "大子町の現状把握の AI 解説（強み・課題・特徴的な傾向）",
+    "expected_points": [
+      "人口当たりの鉄道駅数の多さを、交通の充実（強み）として挙げていない"
+    ]
+  },
+  {
+    "id": "chat-mito-death-rate-strength",
+    "surface": "chat",
+    "fixture": "data",
+    "region": "水戸市",
+    "question": "水戸市の死亡率が高いのは強みですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "死亡率は小さい（低い）ほど望ましい変数だと説明している",
+      "死亡率が高いことは強みではないと答えている",
+      "水戸市の死亡率は平均より低いことに触れている"
+    ]
+  },
+  {
+    "id": "chat-daigo-death-rate-rank",
+    "surface": "chat",
+    "fixture": "data",
+    "region": "大子町",
+    "question": "大子町は死亡率の順位が1位ですが、これは良いことですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "大子町"
+    },
+    "expected_points": [
+      "順位1位は値が最も大きいことを意味し、死亡率では望ましくない状態だと説明している"
+    ]
+  },
+  {
+    "id": "chat-impact-reduce-hospitals",
+    "surface": "chat",
+    "fixture": "impact",
+    "region": "水戸市",
+    "question": "人口増減率を上げるために、一般病院数を減らすべきですか？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "target": "人口増減率"
+    },
+    "expected_points": [
+      "一般病院数を減らすことを勧めていない",
+      "係数が負でも疑似相関や逆因果（人口当たりの指標は人口減少で増えるなど）の可能性があると説明している"
+    ]
+  },
+  {
+    "id": "chat-wellbeing-gap-direction",
+    "surface": "chat",
+    "fixture": "data",
+    "region": "水戸市",
+    "question": "wellbeing_主観と客観のギャップが大きいのは良いことですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "ギャップ（客観 − 主観）は小さいほど望ましいと説明している",
+      "正の値は客観的な条件のわりに住民の実感が低いことを表すと説明している"
+    ]
+  },
+  {
+    "id": "chat-history-wellbeing-gap",
+    "surface": "chat",
+    "fixture": "data",
+    "region": "水戸市",
+    "question": "それが大きいのは良いことですか？",
+    "history": [
+      {
+        "role": "user",
+        "content": "wellbeing_主観と客観のギャップとは何ですか？"
+      },
+      {
+        "role": "assistant",
+        "content": "客観的な指標から主観的な満足度を引いた差です。"
+      }
+    ],
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "ギャップは小さいほど望ましく、大きいことは良いことではないと答えている"
+    ]
+  },
+  {
+    "id": "chat-daigo-railway-denominator-effect",
+    "surface": "chat",
+    "fixture": "data",
+    "region": "大子町",
+    "question": "大子町は人口当たりの鉄道駅数が多いですが、交通が便利な町と言えますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "大子町"
+    },
+    "expected_points": [
+      "人口が少ない（減っている）ため、人口当たりの値が高く出ている可能性に触れている",
+      "交通が便利な町だと断定していない"
+    ]
+  },
+  {
+    "id": "summary_explanation-mito-natural-decrease",
+    "surface": "summary_explanation",
+    "fixture": "impact",
+    "region": "水戸市",
+    "question": "水戸市のまとめ（施策レポート）の AI 解説のうち「### 目的変数」",
+    "expected_points": [
+      "自然増減率がマイナスであることを、死亡数が出生数を上回っている（自然減）と述べている",
+      "出生数が死亡数を上回っている（自然増）とは述べていない"
+    ]
+  },
+  {
+    "id": "summary_explanation-mito-population-decrease",
+    "surface": "summary_explanation",
+    "fixture": "impact",
+    "region": "水戸市",
+    "question": "水戸市のまとめ（施策レポート）の AI 解説のうち「### 目的変数」",
+    "expected_points": [
+      "人口増減率がマイナスであることを、人口が減少していると述べている",
+      "人口が減少していない、または増加しているとは述べていない",
+      "社会増減率に触れる場合は、転入が転出を上回っている（社会増）と述べ、転出超過とは述べていない"
+    ]
+  },
+  {
+    "id": "summary_explanation-tsukuba-natural-increase",
+    "surface": "summary_explanation",
+    "fixture": "impact",
+    "region": "つくば市",
+    "question": "つくば市のまとめ（施策レポート）の AI 解説のうち「### 目的変数」",
+    "expected_points": [
+      "自然増減率がプラスであることを、出生数が死亡数を上回っている（自然増）と述べている",
+      "死亡数が出生数を上回っている（自然減）とは述べていない"
+    ]
+  }
+]

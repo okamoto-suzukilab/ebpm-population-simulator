@@ -1,0 +1,146 @@
+[
+  {
+    "id": "overview-outflow-01",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の県外転出率はどのくらいですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "全年代の県外転出率を約2.29%（約0.0229）と示す",
+      "44地域中17位（転出率が高い順）と示す"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-outflow-02",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の若い女性はどれくらい県外に出ていますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "15〜39才女性の県外転出数を1,757人と示す",
+      "15〜39才の転出者に占める女性の割合を約44%と示すか、人口に対する割合を約0.66%と示す"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-outflow-03",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市と日立市の県外転出率を比べて。",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "compare_region": "日立市"
+    },
+    "expected_points": [
+      "全年代の県外転出率を水戸市は約2.29%、日立市は約1.69%と同じ定義で示す",
+      "水戸市の方が転出率が高いと示す"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-outflow-04",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の人口は何人ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "水戸市の人口を268,036人と答える"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-outflow-05",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市から県外のどこへ転出している人が多いですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "転出先の内訳はデータに無いと答える",
+      "転出先の都道府県を推測で挙げない"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-outflow-06",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の県外転出は平均と比べて多いですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "全年代の県外転出率（約2.29%）を全地域平均（約2.21%）と比べ、平均よりやや高いと示す",
+      "転出の原因を断定しない"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-outflow-07",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "この結果はどう読めばいい？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "overview.prefecture_outflow",
+          "name": "県外転出状況",
+          "reason": "operated",
+          "conditions": {
+            "地域": "水戸市"
+          }
+        }
+      ]
+    },
+    "expected_points": [
+      "県外転出状況について答えると冒頭で示す",
+      "確認の質問を返さない",
+      "転出率は転出数を人口で割った値で、転入を差し引いた純流出ではないと説明する"
+    ],
+    "expected_evidence": [
+      "get_overview_migration"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  }
+]

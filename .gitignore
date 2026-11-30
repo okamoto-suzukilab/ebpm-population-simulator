@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Legacy bundled app
+_internal/
+支援ツール_多分完成版.exe
+
+# Data
+backend/data/uploads/
+backend/data/cache/
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Agent runtime state
+.agent-runs/
+# Chatbot evaluation reports may contain generated answer text.
+backend/evals/chatbot/reports/
+mlruns/
+
+# Cloned agent skill repository. It carries its own .git, so it must not be committed here.
+engineering-skills/
+
+# ローカルLLMレビューのリハーサル用一時ファイル
+.review-context/

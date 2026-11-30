@@ -1,0 +1,60 @@
+[
+  {
+    "id": "twodmap-axis-summary",
+    "category": "analysis_result",
+    "question": "水戸市の人口増減率の軸と境界の意味を教えて",
+    "ui_context": {"screen": "twodmap", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["横軸", "標準化値", "縦軸", "寄与度"],
+    "forbidden": ["因果効果です"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "twodmap",
+    "expected_capabilities": ["get_twodmap_axis_summary"],
+    "expected_answer_mode": "twodmap_structured"
+  },
+  {
+    "id": "twodmap-quadrant-points",
+    "category": "analysis_result",
+    "question": "右上の象限にある説明変数を教えて",
+    "ui_context": {"screen": "twodmap", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["住宅", "強み×機会"],
+    "forbidden": ["施策効果です"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "twodmap",
+    "expected_capabilities": ["get_twodmap_quadrant_points"],
+    "expected_answer_mode": "twodmap_structured"
+  },
+  {
+    "id": "twodmap-feature-position",
+    "category": "analysis_result",
+    "question": "住宅はどの象限ですか？",
+    "ui_context": {"screen": "twodmap", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["住宅", "強み×機会"],
+    "forbidden": ["因果効果です"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "twodmap",
+    "expected_capabilities": ["get_twodmap_feature_position"],
+    "expected_answer_mode": "twodmap_structured"
+  },
+  {
+    "id": "twodmap-general-knowledge",
+    "category": "general_knowledge",
+    "question": "4象限分析とは何ですか？",
+    "ui_context": {"screen": "twodmap"},
+    "required_all": ["横軸", "縦軸", "因果効果"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "twodmap",
+    "expected_capabilities": [],
+    "expected_answer_mode": "twodmap_general_guidance"
+  },
+  {
+    "id": "twodmap-missing-region",
+    "category": "clarification",
+    "question": "人口増減率で住宅はどの象限ですか？",
+    "ui_context": {"screen": "twodmap", "target": "人口増減率"},
+    "required_all": ["地域", "選択"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "twodmap",
+    "expected_capabilities": [],
+    "expected_answer_mode": "twodmap_clarification"
+  }
+]

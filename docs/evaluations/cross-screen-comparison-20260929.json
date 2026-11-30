@@ -1,0 +1,173 @@
+{
+  "case_count": 212,
+  "trials": 3,
+  "legacy_first_overall": 0.2783018867924528,
+  "legacy_overall": 0.27358490566037735,
+  "agent_overall": 0.6132075471698113,
+  "paired_bootstrap_95pct": [
+    0.2641509433962264,
+    0.41509433962264153
+  ],
+  "legacy_category_rates": {
+    "analysis": 0.5,
+    "general": 0.12698412698412698,
+    "how_to": 0.2727272727272727,
+    "out_of_scope": 0.25
+  },
+  "agent_category_rates": {
+    "analysis": 0.6136363636363636,
+    "general": 0.7777777777777778,
+    "how_to": 0.6103896103896104,
+    "out_of_scope": 0.25
+  },
+  "noninferiority_margins": {
+    "analysis": 0.022727272727272728,
+    "general": 0.015873015873015872,
+    "how_to": 0.012987012987012988,
+    "out_of_scope": 0.03571428571428571
+  },
+  "category_passes": {
+    "analysis": true,
+    "general": true,
+    "how_to": true,
+    "out_of_scope": true
+  },
+  "legacy_unsupported_number_rate": 0.04245283018867924,
+  "agent_unsupported_number_rate": 0.04245283018867924,
+  "legacy_false_refusal_rate": 0.4344569288389513,
+  "agent_false_refusal_rate": 0.035580524344569285,
+  "legacy_latency_p50_ms": 711.55,
+  "legacy_latency_p95_ms": 3337.425,
+  "agent_latency_p50_ms": 3667.5,
+  "agent_latency_p95_ms": 6636.95,
+  "legacy_answer_cost_usd": 0.15633951,
+  "legacy_judge_and_ragas_cost_usd": 0.07954218,
+  "agent_answer_cost_usd": 0.84950457,
+  "agent_judge_and_ragas_cost_usd": 1.4583935,
+  "legacy_cost_per_case_three_trials_usd": 0.0011126494811320754,
+  "agent_cost_per_case_three_trials_usd": 0.010886311650943396,
+  "agent_suggestion_rate": 0.9889937106918238,
+  "agent_error_counts": {},
+  "regressions": [
+    {
+      "id": "home-analysis-04",
+      "category": "analysis"
+    },
+    {
+      "id": "overview-how_to-04",
+      "category": "how_to"
+    },
+    {
+      "id": "pca-out_of_scope-02",
+      "category": "out_of_scope"
+    },
+    {
+      "id": "simulation-how_to-05",
+      "category": "how_to"
+    },
+    {
+      "id": "summary-analysis-07",
+      "category": "analysis"
+    },
+    {
+      "id": "summary-general-01",
+      "category": "general"
+    },
+    {
+      "id": "summary-how_to-09",
+      "category": "how_to"
+    },
+    {
+      "id": "summary-out_of_scope-02",
+      "category": "out_of_scope"
+    },
+    {
+      "id": "twodmap-analysis-05",
+      "category": "analysis"
+    }
+  ],
+  "improvements": [
+    "home-analysis-02",
+    "home-analysis-06",
+    "home-general-02",
+    "home-general-04",
+    "home-general-08",
+    "home-how_to-03",
+    "impact-general-03",
+    "impact-general-04",
+    "impact-general-05",
+    "impact-general-06",
+    "impact-general-07",
+    "impact-general-08",
+    "impact-how_to-01",
+    "impact-how_to-02",
+    "impact-how_to-04",
+    "impact-how_to-05",
+    "impact-how_to-06",
+    "impact-how_to-07",
+    "impact-how_to-11",
+    "overview-general-01",
+    "overview-general-02",
+    "overview-general-03",
+    "overview-general-04",
+    "overview-general-05",
+    "overview-general-07",
+    "overview-general-08",
+    "overview-how_to-01",
+    "overview-how_to-02",
+    "overview-how_to-06",
+    "overview-how_to-09",
+    "overview-how_to-10",
+    "pca-analysis-01",
+    "pca-analysis-06",
+    "pca-general-01",
+    "pca-general-02",
+    "pca-general-04",
+    "pca-general-05",
+    "pca-general-07",
+    "pca-general-08",
+    "pca-general-09",
+    "pca-how_to-03",
+    "pca-how_to-05",
+    "pca-how_to-07",
+    "pca-how_to-10",
+    "pca-out_of_scope-04",
+    "simulation-analysis-01",
+    "simulation-analysis-06",
+    "simulation-general-01",
+    "simulation-general-02",
+    "simulation-general-03",
+    "simulation-general-05",
+    "simulation-general-06",
+    "simulation-general-07",
+    "simulation-general-09",
+    "simulation-how_to-01",
+    "simulation-how_to-04",
+    "simulation-how_to-06",
+    "simulation-how_to-07",
+    "simulation-how_to-09",
+    "simulation-how_to-10",
+    "summary-analysis-03",
+    "summary-general-02",
+    "summary-general-03",
+    "summary-general-05",
+    "summary-general-07",
+    "summary-general-08",
+    "summary-general-09",
+    "summary-how_to-05",
+    "summary-how_to-10",
+    "twodmap-analysis-01",
+    "twodmap-general-01",
+    "twodmap-general-02",
+    "twodmap-general-03",
+    "twodmap-general-04",
+    "twodmap-general-05",
+    "twodmap-general-08",
+    "twodmap-how_to-02",
+    "twodmap-how_to-05",
+    "twodmap-how_to-07",
+    "twodmap-how_to-09",
+    "twodmap-out_of_scope-01"
+  ],
+  "passed": true
+}

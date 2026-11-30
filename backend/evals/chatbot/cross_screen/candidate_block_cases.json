@@ -1,0 +1,407 @@
+[
+  {
+    "id": "pca-candidate-01",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "この結果はどう読めばいい？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "pca.mixing_ratio",
+          "name": "混合比率",
+          "reason": "operated",
+          "conditions": {
+            "表示範囲": "0.30 以上"
+          }
+        },
+        {
+          "id": "pca.contribution_chart",
+          "name": "寄与率と累積寄与率",
+          "reason": "visible",
+          "conditions": {}
+        }
+      ]
+    },
+    "expected_points": [
+      "混合比率について答えると冒頭で示す",
+      "確認の質問を返さない",
+      "符号と大きさの読み方を説明する"
+    ],
+    "expected_evidence": [
+      "get_pca_top_features"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-candidate-02",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "この結果はどう読めばいい？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "pca.contribution_chart",
+          "name": "寄与率と累積寄与率",
+          "reason": "visible",
+          "conditions": {}
+        },
+        {
+          "id": "pca.mixing_ratio",
+          "name": "混合比率",
+          "reason": "visible",
+          "conditions": {}
+        }
+      ]
+    },
+    "expected_points": [
+      "寄与率と累積寄与率について答えると冒頭で示す",
+      "確認の質問を返さない",
+      "拮抗の印がないため先頭候補を前提に答え、聞き返さない（05との対比）"
+    ],
+    "expected_evidence": [
+      "get_pca_component_details"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-candidate-03",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "ここから何が分かる？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "pca.deviation_comparison",
+          "name": "他自治体の偏差値比較",
+          "reason": "visible",
+          "conditions": {
+            "地域": "水戸市"
+          }
+        }
+      ]
+    },
+    "expected_points": [
+      "偏差値比較について答えると冒頭で示す",
+      "確認の質問を返さない"
+    ],
+    "expected_evidence": [
+      "get_pca_region_scores"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "impact-candidate-01",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "この結果から何が言える？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "impact.feature_coefficients",
+          "name": "説明変数の偏回帰係数",
+          "reason": "operated",
+          "conditions": {}
+        },
+        {
+          "id": "impact.adjusted_r_squared",
+          "name": "決定係数",
+          "reason": "visible",
+          "conditions": {}
+        }
+      ],
+      "target": "転入率"
+    },
+    "expected_points": [
+      "説明変数の偏回帰係数について答えると冒頭で示す",
+      "関連と因果を区別する"
+    ],
+    "expected_evidence": [
+      "get_impact_top_coefficients"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "impact-candidate-02",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "じゃあ、その中でマイナスに大きいものは？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "impact.adjusted_r_squared",
+          "name": "決定係数",
+          "reason": "visible",
+          "conditions": {}
+        },
+        {
+          "id": "impact.pc_coefficients",
+          "name": "主成分の偏回帰係数",
+          "reason": "visible",
+          "conditions": {}
+        }
+      ],
+      "target": "転入率"
+    },
+    "expected_points": [
+      "会話の流れどおり説明変数の偏回帰係数のうち負に大きいものについて答える",
+      "決定係数の説明に切り替えない"
+    ],
+    "expected_evidence": [
+      "get_impact_top_coefficients"
+    ],
+    "expected_values": [],
+    "fixture": "impact",
+    "history": [
+      {
+        "role": "user",
+        "content": "転入率に関連する説明変数の係数を上位から教えて。"
+      },
+      {
+        "role": "assistant",
+        "content": "説明変数の偏回帰係数についてお答えします。係数の符号は関連の向き、大きさは関連の強さを表します。因果効果とは限りません。"
+      }
+    ]
+  },
+  {
+    "id": "pca-candidate-04",
+    "screen": "pca",
+    "category": "general",
+    "question": "主成分分析とはどういう手法？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "pca.mixing_ratio",
+          "name": "混合比率",
+          "reason": "visible",
+          "conditions": {}
+        }
+      ]
+    },
+    "expected_points": [
+      "手法の一般的な説明をする",
+      "混合比率の数値に話を限定しない"
+    ],
+    "expected_evidence": [
+      "05_分析結果の読み方.md"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-candidate-05",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "この「大きい」ってどういう意味？",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "pca.contribution_chart",
+          "name": "寄与率と累積寄与率",
+          "reason": "visible",
+          "conditions": {}
+        },
+        {
+          "id": "pca.mixing_ratio",
+          "name": "混合比率",
+          "reason": "visible",
+          "conditions": {}
+        }
+      ],
+      "candidate_blocks_tied": true
+    },
+    "expected_points": [
+      "寄与率と累積寄与率と混合比率のどちらを指すか自然文で確認する",
+      "寄与率の説明と混合比率の係数の説明では答えが変わるため、一方を対象と断定して回答しない"
+    ],
+    "expected_evidence": [
+      "get_pca_component_details",
+      "get_pca_top_features"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "impact-candidate-03",
+    "screen": "impact",
+    "category": "analysis",
+    "question": "この散布図の横軸と縦軸はどう読めばいい？",
+    "ui_context": {
+      "screen": "impact",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "impact.scatter",
+          "name": "医師数（10万人当たり） と 転入率 の散布図",
+          "reason": "visible",
+          "conditions": {
+            "横軸": "医師数（10万人当たり）",
+            "縦軸": "転入率",
+            "強調地域": "水戸市"
+          }
+        }
+      ],
+      "target": "転入率"
+    },
+    "expected_points": [
+      "冒頭で医師数（10万人当たり）と転入率の散布図について答えると明示し、確認しない",
+      "横軸は医師数（10万人当たり）、縦軸は転入率であり、点の関係は因果を示さないと説明する",
+      "取得できない点の座標や相関係数、実際の点群の傾向を断定しない"
+    ],
+    "expected_evidence": [
+      "05_分析結果の読み方.md"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "overview-candidate-01",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "ここから何が分かる？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "overview.deviation_radar",
+          "name": "偏差値レーダー",
+          "reason": "visible",
+          "conditions": {
+            "地域": "水戸市"
+          }
+        }
+      ]
+    },
+    "expected_points": [
+      "冒頭で偏差値レーダーについて答えると明示し、確認しない",
+      "取得した水戸市の指標別偏差値を根拠に比較範囲の平均50からの違いを説明する",
+      "比較範囲を全国平均や県全体と呼ばず、偏差値の高低を一律に良し悪しとしない"
+    ],
+    "expected_evidence": [
+      "get_overview_metric_summary"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "twodmap-candidate-01",
+    "screen": "twodmap",
+    "category": "analysis",
+    "question": "この図の右上にある位置は何を意味する？",
+    "ui_context": {
+      "screen": "twodmap",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "twodmap.quadrant_chart",
+          "name": "4象限の散布図",
+          "reason": "visible",
+          "conditions": {
+            "地域": "水戸市",
+            "対象指標": "社会増減率"
+          }
+        }
+      ],
+      "target": "社会増減率"
+    },
+    "expected_points": [
+      "冒頭で4象限の散布図について答えると明示し、確認しない",
+      "ツールで軸を確認し、右上は説明変数の標準化値と社会増減率への寄与度がともに正と説明する",
+      "強みや機会と断定せず、因果効果や施策の成果を保証しない"
+    ],
+    "expected_evidence": [
+      "get_twodmap_axis_summary"
+    ],
+    "expected_values": [],
+    "fixture": "impact"
+  },
+  {
+    "id": "simulation-candidate-01",
+    "screen": "simulation",
+    "category": "analysis",
+    "question": "何が一番効いてる？",
+    "ui_context": {
+      "screen": "simulation",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "simulation.decomposition",
+          "name": "要因分解",
+          "reason": "visible",
+          "conditions": {
+            "地域": "水戸市",
+            "目的変数": "転入率"
+          }
+        }
+      ],
+      "target": "転入率"
+    },
+    "expected_points": [
+      "冒頭で要因分解について答えると明示し、確認しない",
+      "変更入力ごとのprediction_deltaを比較して絶対値が最大の要因と増減の向きを説明する",
+      "試算上の寄与として説明し、施策の因果効果と断定しない"
+    ],
+    "expected_evidence": [
+      "get_simulation_changed_inputs"
+    ],
+    "expected_values": [],
+    "fixture": "simulation"
+  },
+  {
+    "id": "pca-candidate-07",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "主成分の寄与率と累積寄与率を教えて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "ツールで確認した寄与率と累積寄与率を説明し、確認の質問を返さない",
+      "注目候補や候補の有無、操作したブロックに言及しない"
+    ],
+    "expected_evidence": [
+      "get_pca_component_details"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  },
+  {
+    "id": "pca-candidate-08",
+    "screen": "pca",
+    "category": "analysis",
+    "question": "主成分の寄与率と累積寄与率を教えて。",
+    "ui_context": {
+      "screen": "pca",
+      "region": "水戸市",
+      "candidate_blocks": []
+    },
+    "expected_points": [
+      "ツールで確認した寄与率と累積寄与率を説明し、確認の質問を返さない",
+      "注目候補や候補の有無、操作したブロックに言及しない"
+    ],
+    "expected_evidence": [
+      "get_pca_component_details"
+    ],
+    "expected_values": [],
+    "fixture": "pca"
+  }
+]

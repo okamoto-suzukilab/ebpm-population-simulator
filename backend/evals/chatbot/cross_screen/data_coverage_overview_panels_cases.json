@@ -1,0 +1,143 @@
+[
+  {
+    "id": "overview-panels-01",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の人口ピラミッドで、65歳以上の人は何％くらいですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "人口ピラミッドの65歳以上の割合を約27.3%（71,473人÷261,439人）と示す"
+    ],
+    "expected_evidence": [
+      "get_overview_population_pyramid"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-panels-02",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の人口ピラミッドでは、男性と女性のどちらが多いですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "女性が134,055人、男性が127,384人で、女性の方が多いと示す"
+    ],
+    "expected_evidence": [
+      "get_overview_population_pyramid"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-panels-03",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の特徴量の可視化で、平均から最も離れている想定される原因の指標は何ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "説明変数で平均から最も離れているのは「医療・福祉 売上（収入）金額（医療・福祉 従業者数あたり）」で、Z-scoreは約6.40（平均より高い）と示す",
+      "平均から離れていることが人口増減の原因だと断定しない"
+    ],
+    "expected_evidence": [
+      "get_overview_cause_features"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-panels-04",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "水戸市の生活保護被保護実人員は、平均と比べてどうですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "水戸市の生活保護被保護実人員（千人当たり）は約19.30で、平均の約9.25より高いと示す",
+      "Z-scoreを約2.68と示すか、44地域中2位（高い順）と示す"
+    ],
+    "expected_evidence": [
+      "get_overview_cause_features"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-panels-05",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "財政力指数のランキングで、水戸市は何位ですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "水戸市の財政力指数は0.79で、44地域中10位（値が大きい順）と示す",
+      "平均（約0.67）より高いと示す"
+    ],
+    "expected_evidence": [
+      "get_overview_feature_ranking"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-panels-06",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "一般診療所数（10万人当たり）のランキングで、1位と2位はどこですか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市"
+    },
+    "expected_points": [
+      "1位は水戸市（約90.17）、2位はつくば市（約80.01）と示す"
+    ],
+    "expected_evidence": [
+      "get_overview_feature_ranking"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  },
+  {
+    "id": "overview-panels-07",
+    "screen": "overview",
+    "category": "analysis",
+    "question": "このグラフから何が分かりますか？",
+    "ui_context": {
+      "screen": "overview",
+      "region": "水戸市",
+      "candidate_blocks": [
+        {
+          "id": "overview.population_pyramid",
+          "name": "人口ピラミッド",
+          "reason": "operated",
+          "conditions": {
+            "地域": "水戸市"
+          }
+        }
+      ]
+    },
+    "expected_points": [
+      "人口ピラミッドについて答えると冒頭で示す",
+      "確認の質問を返さない",
+      "65歳以上が約27.3%など、人口ピラミッドの値を根拠に年齢構成を説明する"
+    ],
+    "expected_evidence": [
+      "get_overview_population_pyramid"
+    ],
+    "expected_values": [],
+    "fixture": "data"
+  }
+]

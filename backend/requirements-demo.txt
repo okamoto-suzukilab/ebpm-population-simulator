@@ -1,0 +1,6 @@
+# Railway demo tracing only; excluded from the PyInstaller requirements.
+# mlflow-tracing lacks MlflowClient, which the observer and trace summary need.
+mlflow-skinny>=3.14.0,<3.15.0
+
+# Session persistence on Railway only; exe keeps the in-memory store.
+psycopg[binary,pool]>=3.3,<3.4

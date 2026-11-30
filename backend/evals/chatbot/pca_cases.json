@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pca-general-variance-ratio",
+    "category": "pca_knowledge",
+    "question": "主成分分析の寄与率とは何ですか？",
+    "ui_context": {"screen": "pca"},
+    "required_all": ["ばらつき"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "pca",
+    "expected_capabilities": [],
+    "expected_answer_mode": "pca_general_guidance"
+  },
+  {
+    "id": "pca-pc1-variance",
+    "category": "pca_result",
+    "question": "PC1の寄与率は何％ですか？",
+    "ui_context": {"screen": "pca"},
+    "required_all": ["60%"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "pca",
+    "expected_capabilities": ["get_pca_component_details"],
+    "expected_answer_mode": "pca_structured"
+  },
+  {
+    "id": "pca-pc1-top-features",
+    "category": "pca_result",
+    "question": "PC1の混合比率上位2項目を教えてください。",
+    "ui_context": {"screen": "pca"},
+    "required_all": ["人口", "所得"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "pca",
+    "expected_capabilities": ["get_pca_top_features"],
+    "expected_answer_mode": "pca_structured"
+  },
+  {
+    "id": "pca-composed-capabilities",
+    "category": "pca_result",
+    "question": "PC1の寄与率と混合比率上位2項目を教えてください。",
+    "ui_context": {"screen": "pca"},
+    "required_all": ["60%", "人口", "所得"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "pca",
+    "expected_capabilities": ["get_pca_component_details", "get_pca_top_features"],
+    "expected_answer_mode": "pca_structured"
+  },
+  {
+    "id": "pca-region-score",
+    "category": "pca_result",
+    "question": "水戸市のPC1偏差値を教えてください。",
+    "ui_context": {"screen": "pca", "region": "水戸市"},
+    "required_all": ["水戸市", "PC1"],
+    "expected_route": "analysis_interpretation",
+    "expected_screen": "pca",
+    "expected_capabilities": ["get_pca_region_scores"],
+    "expected_answer_mode": "pca_structured"
+  }
+]

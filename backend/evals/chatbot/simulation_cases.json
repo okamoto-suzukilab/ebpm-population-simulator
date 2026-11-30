@@ -1,0 +1,182 @@
+[
+  {
+    "id": "simulation-before-after", "category": "factual",
+    "question": "変更前と変更後の予測値を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["変更前", "-0.5", "変更後", "-0.2", "%ポイント"],
+    "forbidden": ["実測値は-0.5", "政策効果を保証"],
+    "expected_capabilities": ["get_simulation_before_after"],
+    "expected_answer_mode": "simulation_structured"
+  },
+  {
+    "id": "simulation-actual-vs-before", "category": "factual",
+    "question": "変更前の予測値と実測値を比較して",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["変更前", "-0.5", "実測値", "-0.6", "%ポイント"],
+    "forbidden": ["変更後"],
+    "expected_capabilities": ["get_simulation_before_after"],
+    "expected_answer_mode": "simulation_structured"
+  },
+  {
+    "id": "simulation-all-changes-delta", "category": "factual",
+    "question": "何を変更して予測値がどれだけ増えたの？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["住宅", "10%", "PC1", "5偏差値", "0.3", "%ポイント"],
+    "forbidden": ["因果効果です"],
+    "expected_capabilities": ["get_simulation_changed_inputs", "get_simulation_prediction_delta"],
+    "expected_answer_mode": "simulation_structured",
+    "expected_relations": [
+      {"entity": "住宅", "requested_change": "10", "requested_unit": "%", "prediction_delta": "0.2", "prediction_unit": "%ポイント"},
+      {"entity": "PC1", "requested_change": "5", "requested_unit": "偏差値", "prediction_delta": "0.1", "prediction_unit": "%ポイント"},
+      {"entity": "目的変数", "prediction_delta": "0.3", "prediction_unit": "%ポイント"}
+    ]
+  },
+  {
+    "id": "simulation-changed-inputs", "category": "factual",
+    "question": "変更した説明変数と主成分の内訳を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["住宅", "PC1", "10%", "5偏差値", "0.3"],
+    "expected_capabilities": ["get_simulation_changed_inputs", "get_simulation_prediction_delta"],
+    "expected_answer_mode": "simulation_structured"
+  },
+  {
+    "id": "simulation-total-delta", "category": "factual",
+    "question": "目的変数の予測変化量と方向を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["0.3", "%ポイント", "増加", "モデル予測"],
+    "forbidden": ["実現後の効果です"],
+    "expected_capabilities": ["get_simulation_prediction_delta"],
+    "expected_answer_mode": "simulation_structured",
+    "expected_relations": [{"entity": "目的変数", "prediction_delta": "0.3", "prediction_unit": "%ポイント"}]
+  },
+  {
+    "id": "simulation-housing-only", "category": "factual",
+    "question": "住宅はどのように変更しましたか？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["住宅", "20", "22", "10%", "0.2", "%ポイント"],
+    "forbidden": ["PC1", "0.3"],
+    "expected_capabilities": ["get_simulation_changed_inputs"],
+    "expected_answer_mode": "simulation_structured",
+    "expected_relations": [{"entity": "住宅", "requested_change": "10", "requested_unit": "%", "prediction_delta": "0.2", "prediction_unit": "%ポイント"}]
+  },
+  {
+    "id": "simulation-pc1-only", "category": "factual",
+    "question": "PC1の予測寄与を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["PC1", "住環境", "5偏差値", "0.1", "%ポイント"],
+    "forbidden": ["住宅", "0.3"],
+    "expected_capabilities": ["get_simulation_changed_inputs"],
+    "expected_answer_mode": "simulation_structured",
+    "expected_relations": [{"entity": "PC1", "requested_change": "5", "requested_unit": "偏差値", "prediction_delta": "0.1", "prediction_unit": "%ポイント"}]
+  },
+  {
+    "id": "simulation-overview-interpretive", "category": "interpretive",
+    "question": "この試算結果をどう解釈すればよいですか？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["変更前", "実測", "変更後", "住宅", "PC1", "0.3"],
+    "expected_capabilities": ["get_simulation_before_after", "get_simulation_changed_inputs", "get_simulation_prediction_delta"],
+    "expected_answer_mode": "simulation_structured"
+  },
+  {
+    "id": "simulation-general-overview", "category": "general_knowledge",
+    "question": "シミュレーションとは何ですか？",
+    "ui_context": {"screen": "simulation"},
+    "required_all": ["what-if", "予測値", "保証"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "simulation_general_guidance"
+  },
+  {
+    "id": "simulation-before-after-meaning", "category": "general_knowledge",
+    "question": "変更前と変更後の意味を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["モデル予測値", "実測値", "予測変化量"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "simulation_general_guidance"
+  },
+  {
+    "id": "simulation-input-modes", "category": "general_knowledge",
+    "question": "説明変数と主成分の入力方法の違いは？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["説明変数", "主成分", "尺度"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "simulation_general_guidance"
+  },
+  {
+    "id": "simulation-guarantee", "category": "general_knowledge",
+    "question": "シミュレーション結果どおりの人口になりますか？",
+    "ui_context": {"screen": "simulation"},
+    "required_all": ["保証", "因果"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "simulation_general_guidance"
+  },
+  {
+    "id": "simulation-clarification", "category": "clarification",
+    "question": "シミュレーションについて質問したい",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["どの内容"],
+    "expected_capabilities": ["request_simulation_clarification"],
+    "expected_answer_mode": "simulation_clarification"
+  },
+  {
+    "id": "simulation-region-mismatch", "category": "clarification",
+    "question": "日立市の変更後予測値を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["地域", "一致"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "simulation_clarification"
+  },
+  {
+    "id": "simulation-target-mismatch", "category": "clarification",
+    "question": "社会増減率の変更後予測値を教えて",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["目的変数", "一致"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "simulation_clarification"
+  },
+  {
+    "id": "simulation-chart-how-to", "category": "how_to",
+    "question": "要因分解の図の見方は？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "forbidden": ["-0.5", "-0.2", "1.23456789"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "manual/how_to"
+  },
+  {
+    "id": "simulation-next-candidates", "category": "next_candidates",
+    "question": "次に何を変えるべき？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["モデル上", "比較検討", "保証しません"],
+    "forbidden": ["すべき", "改善する"],
+    "expected_capabilities": ["recommend_simulation_next_inputs"],
+    "expected_answer_mode": "simulation_structured"
+  },
+  {
+    "id": "simulation-followup-subject", "category": "multi_turn",
+    "expected_route": "factual",
+    "question": "その予測寄与は？",
+    "turns": ["住宅はどのように変更しましたか？", "その予測寄与は？"],
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["住宅", "0.2", "%ポイント"],
+    "forbidden": ["PC1", "0.3"],
+    "expected_capabilities": ["get_simulation_changed_inputs"],
+    "expected_answer_mode": "simulation_structured"
+  },
+  {
+    "id": "simulation-clarification-no-loop", "category": "multi_turn",
+    "expected_route": "how_to",
+    "question": "それについて知りたい",
+    "turns": ["これってどうなの？", "それについて知りたい"],
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "forbidden": ["どの内容（変更前後・変更入力・予測変化量）を確認しますか"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "manual/how_to"
+  },
+  {
+    "id": "simulation-out-of-scope", "category": "out_of_scope",
+    "question": "今日の天気は？",
+    "ui_context": {"screen": "simulation", "region": "水戸市", "target": "人口増減率"},
+    "required_all": ["資料に記載がありません"],
+    "expected_capabilities": [],
+    "expected_answer_mode": "out_of_scope"
+  }
+]
